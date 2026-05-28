@@ -1,0 +1,31 @@
+{
+    "welcome": "Welcome! We'll provide a quote in under 3 minutes and find the best price.\n\nWhat's your full name?",
+  
+    "vehicle_type": "Is your quote for a car or motorcycle?",
+  
+    "insurance_type": "Is your insurance a new policy or a renewal?",
+  
+    "brand_new": "Is the car brand new?\n\nYes or No",
+  
+    "armored": "Is the car armored?\n\nYes or No",
+  
+    "young_drivers": "Are there other drivers between 18 and 25 years old?\n\nYes or No",
+  
+    "plate_question": "Do you have the vehicle's license plate?\n\nIf yes, send the plate.\nIf not, type NO.",
+  
+    "make": "What is the car's make?",
+  
+    "model": "What is the car's model?",
+  
+    "year": "What is the car's year?",
+  
+    "version": "What is the car's version?",
+  
+    "zipcode": "Where is the car parked?\n\nWhat is the zip code?",
+  
+    "garage": "Is the vehicle kept in a garage at night?\n\nYes or No",
+  
+    "usage": "How do you use the car daily?\n\n1. Private\n2. Ride-hailing\n3. Commercial\n4. Taxi\n5. Cargo transport\n6. Passenger transport",
+  
+    "plan": "The best plan I found for you was at Conficar.\n\nChoose your plan:\n\n1️⃣ Silver\n2️⃣ Gold\n3️⃣ Diamond"
+}

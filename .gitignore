@@ -1,0 +1,146 @@
+# =========================
+# NODE MODULES
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# ENV FILES
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# LOG FILES
+# =========================
+logs
+*.log
+
+# =========================
+# MACOS
+# =========================
+.DS_Store
+
+# =========================
+# IDE FILES
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# BUILD FILES
+# =========================
+dist/
+build/
+
+# =========================
+# COVERAGE
+# =========================
+coverage/
+
+# =========================
+# TEMP FILES
+# =========================
+tmp/
+temp/
+
+# =========================
+# SQLITE / DATABASE FILES
+# =========================
+*.sqlite
+*.sqlite3
+
+# =========================
+# DOCKER
+# =========================
+docker-data/
+postgres_data/
+redis_data/
+
+# =========================
+# NGROK
+# =========================
+.ngrok2/
+
+# =========================
+# EVOLUTION API
+# =========================
+evolution-api/.env
+evolution-api/node_modules/
+evolution-api/dist/
+evolution-api/tmp/
+evolution-api/logs/
+
+# =========================
+# INSURANCE BACKEND
+# =========================
+insurance-backend/.env
+insurance-backend/node_modules/
+
+# =========================
+# PM2
+# =========================
+.pm2/
+
+# =========================
+# OS GENERATED
+# =========================
+Thumbs.db
+
+# =========================
+# OPTIONAL UPLOADS
+# =========================
+uploads/
+public/uploads/
+
+# =========================
+# CACHE
+# =========================
+.cache/
+.parcel-cache/
+
+# =========================
+# TYPESCRIPT
+# =========================
+*.tsbuildinfo
+
+# =========================
+# TESTING
+# =========================
+.nyc_output/
+
+# =========================
+# SECRET FILES
+# =========================
+*.pem
+*.key
+*.crt
+
+# =========================
+# DOCKER OVERRIDES
+# =========================
+docker-compose.override.yml
+
+# =========================
+# NEXT.JS (IF ADDED LATER)
+# =========================
+.next/
+
+# =========================
+# EJS GENERATED CACHE
+# =========================
+views-cache/
+
+# =========================
+# OPTIONAL LOCAL DB EXPORTS
+# =========================
+*.sql
+*.dump
+
+ProjectDescription.md

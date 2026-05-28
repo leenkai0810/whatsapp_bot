@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <title>Insurance Leads</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+</head>
+
+<body class="p-4">
+
+<h1 class="mb-4">
+  Insurance Leads
+</h1>
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-striped">
+
+  <thead class="table-dark">
+
+    <tr>
+
+      <th>ID</th>
+
+      <th>Full Name</th>
+
+      <th>Phone</th>
+
+      <th>Vehicle Type</th>
+
+      <th>Insurance Type</th>
+
+      <th>Brand New</th>
+
+      <th>Armored</th>
+
+      <th>Young Drivers</th>
+
+      <th>Plate</th>
+
+      <th>Make</th>
+
+      <th>Model</th>
+
+      <th>Year</th>
+
+      <th>Version</th>
+
+      <th>Zipcode</th>
+
+      <th>Garage</th>
+
+      <th>Usage</th>
+
+      <th>Selected Plan</th>
+
+      <th>Created At</th>
+
+    </tr>
+
+  </thead>
+
+  <tbody>
+
+    <% leads.forEach(lead => { %>
+
+      <tr>
+
+        <td><%= lead.id %></td>
+
+        <td><%= lead.full_name %></td>
+
+        <td><%= lead.phone %></td>
+
+        <td><%= lead.vehicle_type %></td>
+
+        <td><%= lead.insurance_type %></td>
+
+        <td><%= lead.brand_new %></td>
+
+        <td><%= lead.armored %></td>
+
+        <td><%= lead.young_drivers %></td>
+
+        <td><%= lead.plate %></td>
+
+        <td><%= lead.make %></td>
+
+        <td><%= lead.model %></td>
+
+        <td><%= lead.year %></td>
+
+        <td><%= lead.version %></td>
+
+        <td><%= lead.zipcode %></td>
+
+        <td><%= lead.garage %></td>
+
+        <td><%= lead.usage_type %></td>
+
+        <td><%= lead.selected_plan %></td>
+
+        <td><%= lead.created_at %></td>
+
+      </tr>
+
+    <% }) %>
+
+  </tbody>
+
+</table>
+
+</div>
+
+</body>
+</html>
